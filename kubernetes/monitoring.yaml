@@ -1,0 +1,67 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: otel-collector, namespace: reliability}
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: otel-collector}
+  template:
+    metadata:
+      labels: {app: otel-collector}
+    spec:
+      containers:
+        - name: app
+          image: otel/opentelemetry-collector-contrib:0.132.0
+          args: ["--config=/etc/otel.yml"]
+          ports: [{containerPort: 4318}, {containerPort: 8889}]
+          resources:
+            requests: {cpu: 100m, memory: 128Mi}
+            limits: {cpu: '1', memory: 512Mi}
+          volumeMounts:
+            - {name: config, mountPath: '/etc/otel.yml', subPath: config.yml}
+      volumes:
+        - name: config
+          configMap: {name: otel-config}
+---
+apiVersion: v1
+kind: Service
+metadata: {name: otel-collector, namespace: reliability}
+spec:
+  selector: {app: otel-collector}
+  ports:
+    - {name: main, port: 4318, targetPort: 4318}
+    - {name: metrics, port: 8889, targetPort: 8889}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: prometheus, namespace: reliability}
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: prometheus}
+  template:
+    metadata:
+      labels: {app: prometheus}
+    spec:
+      containers:
+        - name: app
+          image: prom/prometheus:v3.5.0
+          args: ["--config.file=/etc/prometheus/prometheus.yml","--storage.tsdb.retention.time=35d"]
+          ports: [{containerPort: 9090}, {containerPort: 8889}]
+          resources:
+            requests: {cpu: 100m, memory: 128Mi}
+            limits: {cpu: '1', memory: 512Mi}
+          volumeMounts:
+            - {name: config, mountPath: '/etc/prometheus/prometheus.yml', subPath: config.yml}
+      volumes:
+        - name: config
+          configMap: {name: prometheus-config}
+---
+apiVersion: v1
+kind: Service
+metadata: {name: prometheus, namespace: reliability}
+spec:
+  selector: {app: prometheus}
+  ports:
+    - {name: main, port: 9090, targetPort: 9090}
+    - {name: metrics, port: 8889, targetPort: 8889}

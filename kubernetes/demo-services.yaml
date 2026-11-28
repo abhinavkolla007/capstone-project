@@ -1,0 +1,131 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: user-service, namespace: reliability}
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: user-service}
+  template:
+    metadata:
+      labels: {app: user-service}
+    spec:
+      containers:
+        - name: app
+          image: cloud-reliability-demo:local
+          imagePullPolicy: IfNotPresent
+          env:
+            - {name: SERVICE_NAME, value: user-service}
+            - {name: OTEL_SERVICE_NAME, value: user-service}
+            - {name: OTEL_EXPORTER_OTLP_ENDPOINT, value: 'http://otel-collector:4318'}
+            - {name: OTEL_EXPORTER_OTLP_PROTOCOL, value: http/protobuf}
+            - {name: OTEL_METRIC_EXPORT_INTERVAL, value: '10000'}
+            - {name: OTEL_TRACES_EXPORTER, value: none}
+            - {name: OTEL_LOGS_EXPORTER, value: none}
+            - {name: DEMO_ENABLED, value: 'true'}
+            - name: DEMO_TOKEN
+              valueFrom:
+                secretKeyRef: {name: platform-secrets, key: DEMO_TOKEN}
+          ports: [{containerPort: 8080}]
+          readinessProbe:
+            httpGet: {path: /actuator/health/readiness, port: 8080}
+          livenessProbe:
+            httpGet: {path: /actuator/health/liveness, port: 8080}
+            initialDelaySeconds: 60
+          resources:
+            requests: {cpu: 100m, memory: 192Mi}
+            limits: {cpu: '1', memory: 256Mi}
+---
+apiVersion: v1
+kind: Service
+metadata: {name: user-service, namespace: reliability}
+spec:
+  selector: {app: user-service}
+  ports: [{port: 8080, targetPort: 8080}]
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: order-service, namespace: reliability}
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: order-service}
+  template:
+    metadata:
+      labels: {app: order-service}
+    spec:
+      containers:
+        - name: app
+          image: cloud-reliability-demo:local
+          imagePullPolicy: IfNotPresent
+          env:
+            - {name: SERVICE_NAME, value: order-service}
+            - {name: OTEL_SERVICE_NAME, value: order-service}
+            - {name: OTEL_EXPORTER_OTLP_ENDPOINT, value: 'http://otel-collector:4318'}
+            - {name: OTEL_EXPORTER_OTLP_PROTOCOL, value: http/protobuf}
+            - {name: OTEL_METRIC_EXPORT_INTERVAL, value: '10000'}
+            - {name: OTEL_TRACES_EXPORTER, value: none}
+            - {name: OTEL_LOGS_EXPORTER, value: none}
+            - {name: DEMO_ENABLED, value: 'true'}
+            - name: DEMO_TOKEN
+              valueFrom:
+                secretKeyRef: {name: platform-secrets, key: DEMO_TOKEN}
+          ports: [{containerPort: 8080}]
+          readinessProbe:
+            httpGet: {path: /actuator/health/readiness, port: 8080}
+          livenessProbe:
+            httpGet: {path: /actuator/health/liveness, port: 8080}
+            initialDelaySeconds: 60
+          resources:
+            requests: {cpu: 100m, memory: 192Mi}
+            limits: {cpu: '1', memory: 256Mi}
+---
+apiVersion: v1
+kind: Service
+metadata: {name: order-service, namespace: reliability}
+spec:
+  selector: {app: order-service}
+  ports: [{port: 8080, targetPort: 8080}]
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: payment-service, namespace: reliability}
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: payment-service}
+  template:
+    metadata:
+      labels: {app: payment-service}
+    spec:
+      containers:
+        - name: app
+          image: cloud-reliability-demo:local
+          imagePullPolicy: IfNotPresent
+          env:
+            - {name: SERVICE_NAME, value: payment-service}
+            - {name: OTEL_SERVICE_NAME, value: payment-service}
+            - {name: OTEL_EXPORTER_OTLP_ENDPOINT, value: 'http://otel-collector:4318'}
+            - {name: OTEL_EXPORTER_OTLP_PROTOCOL, value: http/protobuf}
+            - {name: OTEL_METRIC_EXPORT_INTERVAL, value: '10000'}
+            - {name: OTEL_TRACES_EXPORTER, value: none}
+            - {name: OTEL_LOGS_EXPORTER, value: none}
+            - {name: DEMO_ENABLED, value: 'true'}
+            - name: DEMO_TOKEN
+              valueFrom:
+                secretKeyRef: {name: platform-secrets, key: DEMO_TOKEN}
+          ports: [{containerPort: 8080}]
+          readinessProbe:
+            httpGet: {path: /actuator/health/readiness, port: 8080}
+          livenessProbe:
+            httpGet: {path: /actuator/health/liveness, port: 8080}
+            initialDelaySeconds: 60
+          resources:
+            requests: {cpu: 100m, memory: 192Mi}
+            limits: {cpu: '1', memory: 256Mi}
+---
+apiVersion: v1
+kind: Service
+metadata: {name: payment-service, namespace: reliability}
+spec:
+  selector: {app: payment-service}
+  ports: [{port: 8080, targetPort: 8080}]

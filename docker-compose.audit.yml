@@ -1,0 +1,14 @@
+# Disposable integration environment. Always use the separate project name below.
+# docker compose -p cloud-reliability-audit -f docker-compose.yml -f docker-compose.audit.yml --profile load up -d
+name: cloud-reliability-audit
+services:
+  postgres:
+    ports: !override []
+  backend:
+    ports: !override ['127.0.0.1:18081:8080']
+  frontend:
+    ports: !override ['127.0.0.1:15173:8080']
+  prometheus:
+    ports: !override ['127.0.0.1:19090:9090']
+  grafana:
+    ports: !override ['127.0.0.1:13001:3000']

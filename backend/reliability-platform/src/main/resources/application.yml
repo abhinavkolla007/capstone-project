@@ -1,0 +1,53 @@
+spring:
+  application:
+    name: reliability-platform
+  lifecycle:
+    timeout-per-shutdown-phase: 20s
+
+server:
+  # Host development binds locally; container deployments override SERVER_ADDRESS.
+  address: ${SERVER_ADDRESS:127.0.0.1}
+  port: ${SERVER_PORT:8080}
+  shutdown: graceful
+  error:
+    include-message: never
+    include-stacktrace: never
+    include-binding-errors: never
+    include-exception: false
+
+platform:
+  name: AI-Driven Cloud Reliability & SLO Automation Platform
+  version: '@project.version@'
+  environment: ${PLATFORM_ENVIRONMENT:local}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      show-details: never
+      probes:
+        enabled: true
+
+---
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://127.0.0.1:5433/reliability}
+    username: ${DB_USERNAME:reliability}
+    password: ${DB_PASSWORD}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
+reliability:
+  prometheus-url: ${PROMETHEUS_URL:http://127.0.0.1:9090}
+  collect-enabled: ${COLLECT_ENABLED:true}
+  poll-ms: ${POLL_MS:60000}
+  demo-enabled: ${DEMO_ENABLED:false}
+  demo-token: ${DEMO_TOKEN:}
+  bootstrap-email: ${BOOTSTRAP_EMAIL:}
+  bootstrap-password: ${BOOTSTRAP_PASSWORD:}

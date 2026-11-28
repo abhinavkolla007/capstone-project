@@ -1,0 +1,1686 @@
+{
+  "scope": "Every distributed file except this inventory. Syntax/integrity checks are not a claim of complete runtime coverage.",
+  "files": [
+    {
+      "path": ".env.example",
+      "bytes": 274,
+      "sha256": "7be38bd80c34c2341c1e4b1bcd99a56e7077591928f592e76ed7b6ba04986169",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": ".gitattributes",
+      "bytes": 59,
+      "sha256": "cc9abab41b76a31fb0568044011445a452b2c49919e1697f8e6eb080653a4b50",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "bytes": 2249,
+      "sha256": "04c388a6f94619b4bc67defdbf5d2d34eab9fe8323b1834d6266471a9e23cff8",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": ".github/workflows/deploy.yml",
+      "bytes": 1409,
+      "sha256": "9107e2800638ed5ff6a9b432f3998df58c5be107f365379434d9a188938581cb",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 302,
+      "sha256": "6149c536b643f7b5a55af1d730fe23272328d8d72a0c9af48b34cb65b702f686",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "README.md",
+      "bytes": 10733,
+      "sha256": "135c682006017e07f9a2b0b8b16626df052df2b7513c48e358cd39a2d6b89712",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "local-links"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/.dockerignore",
+      "bytes": 40,
+      "sha256": "b576b977c6a95fcbfbd77a67f31bd99d44a0df9ff9205b0ea9dd0037ab20df91",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/Dockerfile",
+      "bytes": 404,
+      "sha256": "95164e10f1877a100f716727a66c7641251e61b2e331aaec0d7f77c0bf3e7610",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/pom.xml",
+      "bytes": 3407,
+      "sha256": "9858c64759057ef73ed2b1b099a3f395def55e01f83dde0486abc92037921e64",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "xml-parse"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/ReliabilityPlatformApplication.java",
+      "bytes": 589,
+      "sha256": "5d7414fee0678c85f4ba0d0cbab1afbfab6b973f91263ff9adf5041309934e9d",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/alert/AlertService.java",
+      "bytes": 3140,
+      "sha256": "2eabae44bc8851a0845b0741f3333a2aa08b2f6884e6318b183b26a98f0b8a2c",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/anomaly/AnomalyDetectionService.java",
+      "bytes": 1521,
+      "sha256": "092b4ffdedc63c49f98db427b56600b8e1b5afb06cccb534a212b2c23086c5e7",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/cloud/CloudWatchService.java",
+      "bytes": 1466,
+      "sha256": "7cdc99d70bf0b27d118babfb1c30bc11b0390e56a5750ad358b25f024f6eebdc",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/cloud/KubernetesHealthService.java",
+      "bytes": 3325,
+      "sha256": "110063281cb2f92524780c7c887e348e58cf8d0a12c886e1d3c6300e9fe29002",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/config/Bootstrap.java",
+      "bytes": 2347,
+      "sha256": "194e712c53776bf2df7e3d986a5cd4df1f593d7494a7c41a203bfc459f576978",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/config/PlatformProperties.java",
+      "bytes": 583,
+      "sha256": "9546bc3be58a106e01443a37315738f475a18bf13abc99be9eed2d50b1616d6c",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/config/TimeConfiguration.java",
+      "bytes": 395,
+      "sha256": "e22d6f04c1af6592b8eedd24ca1bad9b046446829db98de22003690ff9b8142e",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/controller/AuthController.java",
+      "bytes": 1001,
+      "sha256": "dd3c7416663624072273d2415c75e3b3881787b825be533a9e40741510e6bbff",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/controller/CloudController.java",
+      "bytes": 2615,
+      "sha256": "45cfe0cd461e511d0b5adcc707d37f9fad986347dc8f90986cf29c13153c35a6",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/controller/DemoController.java",
+      "bytes": 2784,
+      "sha256": "ddba1685b3a30636cc8a7fa67b62774098b85ef334798ea0bde02660575b0617",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/controller/OperationsController.java",
+      "bytes": 5920,
+      "sha256": "a4076a03ed82ae59fd32d4ee92d0f329f589b4851d422720a4e0d64ec84a2a03",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/controller/PlatformController.java",
+      "bytes": 809,
+      "sha256": "74e4a8709041162e758f86e922b0f7bb2d172b35d20cbf1eefbfcdc674e853ca",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/controller/ReliabilityController.java",
+      "bytes": 7958,
+      "sha256": "ab4acbae168bcf54f999248a85d169989940e2f924238a0f0bad2dbb80493052",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/dto/AuthDtos.java",
+      "bytes": 619,
+      "sha256": "65f069d4703d058ca6329409037a9ac03302f36f7beb85f7a26b5a28936d1027",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/dto/PlatformStatusResponse.java",
+      "bytes": 276,
+      "sha256": "85f3326a462435d8f46fcaa952efc410d9bd82b64cef11edd7ea5c3a1ca4b624",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/dto/Views.java",
+      "bytes": 4856,
+      "sha256": "b3524bf325c1d7bf9dfda82e4a1f81ad66360beedc0b8f9ce537d017146bbe6d",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/entity/Alert.java",
+      "bytes": 679,
+      "sha256": "6181e25f55d05d6ef3904d2212842a9bea8d3da7756f3870e8d3ef947c1347f9",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/entity/BaseEntity.java",
+      "bytes": 349,
+      "sha256": "dc7d483e91abacfc3dcc4b6fc851817200dd592c586f665122294ddcb2534777",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/entity/CloudResource.java",
+      "bytes": 388,
+      "sha256": "ceefa405eab2ed0a4314300b8386e3965543d2b0146de8695724fe2f2bb25bb9",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/entity/CloudService.java",
+      "bytes": 760,
+      "sha256": "8ecfb126d40fdea423ade7ac9ed3c256e2ef4f946dc18a9cabf5d313eb454260",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/entity/Incident.java",
+      "bytes": 380,
+      "sha256": "6d6199749f3bf25d04fd10b6c51ecabff3b4f2e4cfcf6789faeeb772fd98058e",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/entity/Recommendation.java",
+      "bytes": 606,
+      "sha256": "da82eac87449c9e698077a2a67d7ecefe4d0f9c699dbacf30ab95b48f6d535dd",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/entity/ReliabilityEvaluation.java",
+      "bytes": 713,
+      "sha256": "571beb9d274c67623e2a3de261f178c3496c18ceb667f0ee7688bb3114678020",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/entity/Slo.java",
+      "bytes": 725,
+      "sha256": "0954cbeecc40b6eda6431ff8d29d37367d3c9b84a9ac24807da46ad27584cbf7",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/entity/SloPolicy.java",
+      "bytes": 533,
+      "sha256": "bec6d4e0dfbeb3dc6c3df4de448d8b325e556ab5a8e4547fb8e9d2043d17fad7",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/entity/TelemetryMetric.java",
+      "bytes": 990,
+      "sha256": "ed58ae449816b91d67700a99737cf6bdd6a6d37cd2ca774a1b2051caa46c6e86",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/entity/UserAccount.java",
+      "bytes": 491,
+      "sha256": "4923fb3d2609e80b376e7eef700d555a28bc0d75a196206b5bc7fdb305c1f5f8",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/errorbudget/BurnRateService.java",
+      "bytes": 554,
+      "sha256": "396e7c9836f75eb946e626aadd53719f14b40c07c9568a0271a86a308dacec95",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/errorbudget/ErrorBudgetService.java",
+      "bytes": 944,
+      "sha256": "a65ce43dbbce41c933d197dba2c6aa4652c6180ad9e2fac34d282198da8e4140",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/exception/ApiException.java",
+      "bytes": 415,
+      "sha256": "7aafdc36011e5aaa24372a957b5e2832a7b214273d08793da39ea015a381ac43",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/exception/GlobalExceptionHandler.java",
+      "bytes": 2927,
+      "sha256": "abf09c388ba989d26bc4d48f4af4f0040b9a12988ed5dd8ef95156414cd2ea97",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/recommendation/RecommendationService.java",
+      "bytes": 1812,
+      "sha256": "a292af00ed7e35cf2d6ca848d9e908208678060a96e5597d13d5ef45ba4068b1",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/repository/AlertRepository.java",
+      "bytes": 337,
+      "sha256": "3494f73e6b8058bc06ef8a5a04c6ce5d61eb7cecf79bc2b01f77660d06c0656a",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/repository/CloudResourceRepository.java",
+      "bytes": 349,
+      "sha256": "5100882aa8286ab322b98e6d276f791d202d0d79b66cd1f5158495c694be23e2",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/repository/CloudServiceRepository.java",
+      "bytes": 595,
+      "sha256": "b43d0b1134a74c3079c5ee25ae1e720b698f26785e3100f77cb82b74f7389f08",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/repository/IncidentRepository.java",
+      "bytes": 349,
+      "sha256": "351e98c92bd9b9cad0e14a9f6cf013adb9ebc5c82dc84886d6111101fc63e657",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/repository/RecommendationRepository.java",
+      "bytes": 373,
+      "sha256": "e7e65dd15a84b2810c2841a6bd4d3cd04cf90d2ec536099215c282c22daf83c7",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/repository/ReliabilityEvaluationRepository.java",
+      "bytes": 579,
+      "sha256": "0ed951e946b4164d73a6f0163864fa44c5694949620e9889e82f03d3b86b854f",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/repository/SloPolicyRepository.java",
+      "bytes": 337,
+      "sha256": "8d707f428616c1e043375e8499aab28fcc9a39b18e4c289b6ca0cedd0419d7b0",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/repository/SloRepository.java",
+      "bytes": 409,
+      "sha256": "fea2124485445e14bf483fb3558d489d76b2299bb97f3ee4e6fec4f71f364b47",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/repository/TelemetryMetricRepository.java",
+      "bytes": 748,
+      "sha256": "3df6e93573a65ebb52261475ea535494bcafabb160b331b6025a19492018ce55",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/repository/UserAccountRepository.java",
+      "bytes": 339,
+      "sha256": "b5c1fa0012d3873192909f2757a2a76f56f8a4c8c9946c00f7f70e28c5361570",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/security/AccessService.java",
+      "bytes": 1902,
+      "sha256": "c97b802cbddb711a383f9d50e6ab451485bc28677545afd56453e3de073aebe8",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/security/SecurityConfiguration.java",
+      "bytes": 3038,
+      "sha256": "809c51848b7f81de3e9052d5c1cad531315b325372f791cb2fefb2560d39cdac",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/service/AuthService.java",
+      "bytes": 3604,
+      "sha256": "28f239b58b32de2566ef49176a154d3bf2ea7e6fb929296770b9fbfdd676e4e9",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/service/BudgetQueryService.java",
+      "bytes": 4874,
+      "sha256": "5365322a78bb8fd08138fcc2e212169470ceddaeb2bd3d2ff02d531b291f10f9",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/service/DemoDataService.java",
+      "bytes": 5453,
+      "sha256": "64578214095defe633509134fcb5378a2c21c29f57db139d00e48261aac09c55",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/service/EvaluationService.java",
+      "bytes": 6741,
+      "sha256": "0d8c77e3102fa6d5defb0c11bf6302d9871634cb684a6aa582f93c74ae15e41a",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/service/PlatformQueryService.java",
+      "bytes": 2710,
+      "sha256": "df2abd92de1d759a11f83aef5c58010e510f653af971330af865931826f9bb61",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/service/PlatformStatusService.java",
+      "bytes": 870,
+      "sha256": "298013862f28ea1a4b101c9efbc42a8079bc61909a05c560e027e37aef518c67",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/service/RetentionService.java",
+      "bytes": 1005,
+      "sha256": "32adfc14f095739bd1508bc6aa9d959a7e58062b302a42b97b3a52a385456819",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/sli/LatencySLIService.java",
+      "bytes": 1717,
+      "sha256": "25f6f3602087d3dbd0a5e7fe60429e1715c4f6b397103ff25ecf6d61b8156297",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/sli/SLIService.java",
+      "bytes": 1116,
+      "sha256": "bcd26b57a2db653dc58c79cb1e09522ec754ecc105f86509c3442c76022b0c05",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/slo/SLOGenerationService.java",
+      "bytes": 6217,
+      "sha256": "73bbda59ce822289fa43609a33929c89a2825933eda30e71805874457a5053eb",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/telemetry/PrometheusService.java",
+      "bytes": 2188,
+      "sha256": "a16bd658d8c62cb04b354f6d4525b307ad8de26963c7c583c3730c7a5ee715e2",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/java/com/cloudreliability/platform/telemetry/TelemetryCollector.java",
+      "bytes": 5062,
+      "sha256": "e0ed523e596c8233458245cb8248a7816a090b6ed33186ca29311efd0f0e4c8b",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/resources/application.yml",
+      "bytes": 1275,
+      "sha256": "cc0f8406e97557979e71c1f3a120c37ba7475502ff3299cc3d6c9b4591889c8c",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/resources/db/migration/V1__platform.sql",
+      "bytes": 5634,
+      "sha256": "9e9f7b41946fd9631f79499c65b793bbe1912ea66e87af36af0c031b92a81c82",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/main/resources/db/migration/V2__integrity.sql",
+      "bytes": 1093,
+      "sha256": "551eafea1fd2265819b0dbff52e4aa50e5b3bbc0dc8bba66808e775877b9d987",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/test/java/com/cloudreliability/platform/DemoHistoryTest.java",
+      "bytes": 1979,
+      "sha256": "444742a00fdad93edd1fd2f40a2eaa5b8e47de98708a3586a1bff11c8c95829f",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/test/java/com/cloudreliability/platform/LatencySLIServiceTest.java",
+      "bytes": 995,
+      "sha256": "8fecf6c1a9dbc20c41adab013f574f0da6e8bb8b026f865a058ff06281075271",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/test/java/com/cloudreliability/platform/PlatformApiTest.java",
+      "bytes": 2808,
+      "sha256": "edcf1b5274d3555b3307d131ef36e13f89745ff3fbf0f70def0f48fcfd323c5b",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/test/java/com/cloudreliability/platform/PostgresIntegrationTest.java",
+      "bytes": 3945,
+      "sha256": "989924819f32942f19d27d00910afa88d3f5c0f007b32fd5f6dc9122340927fc",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/test/java/com/cloudreliability/platform/ReliabilityEngineTest.java",
+      "bytes": 2991,
+      "sha256": "245e0a3131eb2fdfb429d6f95482913db7861f86f29552f996cb92a0d97b9ed7",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/test/java/com/cloudreliability/platform/SecurityIntegrationTest.java",
+      "bytes": 7647,
+      "sha256": "2113a954540a6e623328a93862fb485263febe6f09b90bcd8b20a035601a3d0c",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/test/java/com/cloudreliability/platform/TelemetryCollectorTest.java",
+      "bytes": 1961,
+      "sha256": "f88585845cd672841e8bfc8b4eadf36447084adb75c3b7a219a84453034d3cfa",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/test/java/com/cloudreliability/platform/WorkspaceWorkflowTest.java",
+      "bytes": 9315,
+      "sha256": "e42aceb8088103c469690ecac5c52616558c5b5a8100216b05372289f800a41b",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/test/java/com/cloudreliability/platform/config/PlatformPropertiesTest.java",
+      "bytes": 1186,
+      "sha256": "0dd38e9d0999fcb5ea1f7787732f08f92831a811cbadd19a143d7ec5d1c36057",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/test/java/com/cloudreliability/platform/exception/GlobalExceptionHandlerTest.java",
+      "bytes": 2462,
+      "sha256": "467ada7271697e280079ce399b5567ef7463d5e5464572f382260a1d95b3d472",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/test/java/com/cloudreliability/platform/service/PlatformStatusServiceTest.java",
+      "bytes": 963,
+      "sha256": "34f25aee2508fa6386c6ed6a8186f75869eff7f26a4a67508a914a2becf05262",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "backend/reliability-platform/src/test/resources/application-test.yml",
+      "bytes": 367,
+      "sha256": "eaf358853049fb11143fd2932a510420f19a59403dd4408cbff18d788addb7b7",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "docker-compose.audit.yml",
+      "bytes": 505,
+      "sha256": "d98a40ad3f45110344afebdd3e231e787dbbb0441ef89612e44e8a17b0a2d1e7",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "docker-compose.yml",
+      "bytes": 3417,
+      "sha256": "8bb395341bb251a31b7e9e686f97dfd94413eb91cf063ff565e9d76980d3e42c",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "docs/01-architecture.md",
+      "bytes": 9912,
+      "sha256": "3b42d4c1fac2cfb2685bd0c2e725728e864787316badccdeaa009968e8b2ae5e",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "local-links"
+      ]
+    },
+    {
+      "path": "docs/02-folder-structure.md",
+      "bytes": 3137,
+      "sha256": "3809fee66da104d2fdb5e9a1e9b32754fb0c4b75bfba721ad777e97f28b8ee80",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "local-links"
+      ]
+    },
+    {
+      "path": "docs/03-database.md",
+      "bytes": 2808,
+      "sha256": "2e75fadab17f047f5848a0995bf4a647ba73e3ff269bb3fc5c4135ab0cc7c003",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "local-links"
+      ]
+    },
+    {
+      "path": "docs/04-modules.md",
+      "bytes": 710,
+      "sha256": "ab4a0c669a040d2793455ee1d6d699c760ae70bb90897a2c39101d71b69c6b3c",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "local-links"
+      ]
+    },
+    {
+      "path": "docs/05-api.md",
+      "bytes": 7107,
+      "sha256": "900c0cf544ab34712681f218fafcedb08bad7c18b6c925a5eca3c190c087e97a",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "local-links"
+      ]
+    },
+    {
+      "path": "docs/06-development-phases.md",
+      "bytes": 6713,
+      "sha256": "58d275b20abcd1becbd26f504573f83543ffe65db6038ad8c01b86d35eb5e195",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "local-links"
+      ]
+    },
+    {
+      "path": "docs/07-installation.md",
+      "bytes": 2380,
+      "sha256": "e9b25d8d3b42e2ca603e183569dd29970ce4f0bf8645481e5b19926de03689b3",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "local-links"
+      ]
+    },
+    {
+      "path": "docs/08-phase-1.md",
+      "bytes": 7955,
+      "sha256": "ee8b491e0c24aeb33b93d636cfce7e46c383e7b5de6bbfe023c7b64e52d8a985",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "local-links"
+      ]
+    },
+    {
+      "path": "docs/09-platform-guide.md",
+      "bytes": 9888,
+      "sha256": "ff91d714d9dad0940d07959d8ccff5f7b7e789453d9b9189216832eea8fa88e6",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "local-links"
+      ]
+    },
+    {
+      "path": "docs/10-deployment.md",
+      "bytes": 5357,
+      "sha256": "c55b9f910441a7514057987c6a814cbdbebac855596f74ca4e9e353a9bad1300",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "local-links"
+      ]
+    },
+    {
+      "path": "docs/11-web-application.md",
+      "bytes": 3577,
+      "sha256": "2989efb2d21bd0b45dc7e1dddb5f0637c0958546cc5101d9034520796fae791f",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "local-links"
+      ]
+    },
+    {
+      "path": "docs/12-maintenance.md",
+      "bytes": 3037,
+      "sha256": "d074578c33dddf0fe02e28ac286bde6536a73c60a46268ca3fc1d03bfeeddffa",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "local-links"
+      ]
+    },
+    {
+      "path": "docs/13-audit.md",
+      "bytes": 13531,
+      "sha256": "2db25f59c2acd67260bdc6e52701ad2e9b2a4ac2b18ae0078f31bc35c08e7540",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "local-links"
+      ]
+    },
+    {
+      "path": "docs/postman/phase-1.postman_collection.json",
+      "bytes": 3551,
+      "sha256": "90a73a84ba6678eeadf022cb8ff8f0da40df0bc61a0593657aee09a8cee7b0e4",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "json-parse"
+      ]
+    },
+    {
+      "path": "docs/postman/platform.postman_collection.json",
+      "bytes": 12124,
+      "sha256": "3a8350c46d674d3085cad901454887e30fd53e2b64ab739b596e6d1fa1d29af3",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "json-parse"
+      ]
+    },
+    {
+      "path": "docs/results/detection.json",
+      "bytes": 876,
+      "sha256": "ebf3d6eaa73c73e8c89f5ad06356d6452d5493eac857826c42096514fd0fb32e",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "json-parse"
+      ]
+    },
+    {
+      "path": "docs/schema.sql",
+      "bytes": 6727,
+      "sha256": "5e6cce715d9075a71bb0fa9a674d364e4664847904df9868e1b343dfecd7609e",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "docs/screenshots/completed-workspace.jpg",
+      "bytes": 58108,
+      "sha256": "e5dd204deac5e8b4fc7dcb5d89877c3741cac4eb4882e9560b8c21481f1019b0",
+      "checks": [
+        "readable",
+        "sha256",
+        "image-signature"
+      ]
+    },
+    {
+      "path": "docs/screenshots/final-signin.jpg",
+      "bytes": 60840,
+      "sha256": "6ced504f4f4657cbb119cdcb4888fd6a6cdfe40a0b5c1b7c31af330f9a0fe534",
+      "checks": [
+        "readable",
+        "sha256",
+        "image-signature"
+      ]
+    },
+    {
+      "path": "docs/screenshots/hero-cloud-animation.jpg",
+      "bytes": 51715,
+      "sha256": "26c0ad6cbd2c71ec0c71714e3ab354f408dd632a6c7985fc619ec80ad46ae800",
+      "checks": [
+        "readable",
+        "sha256",
+        "image-signature"
+      ]
+    },
+    {
+      "path": "docs/screenshots/live-payment.jpg",
+      "bytes": 68932,
+      "sha256": "701634d3e0fbce5a75a7969fcd5dc7e1ba42cb11ac218eb46a87827ccb2f3e30",
+      "checks": [
+        "readable",
+        "sha256",
+        "image-signature"
+      ]
+    },
+    {
+      "path": "docs/screenshots/reliability-automation.jpg",
+      "bytes": 51016,
+      "sha256": "5ff0d65d56952ad256b947206a3722c7462b960882d137d23efa0c289ee19d85",
+      "checks": [
+        "readable",
+        "sha256",
+        "image-signature"
+      ]
+    },
+    {
+      "path": "docs/screenshots/review-overview.jpg",
+      "bytes": 76982,
+      "sha256": "0b5b71ab73e927f00bec27b5e31a3e9e1c732cd6a63f98249fe265d441772c2e",
+      "checks": [
+        "readable",
+        "sha256",
+        "image-signature"
+      ]
+    },
+    {
+      "path": "docs/screenshots/signin-consoles.jpg",
+      "bytes": 46708,
+      "sha256": "c225f92ec89f253b31379af64840d9807c8270af84494ce5db0723c519dabc93",
+      "checks": [
+        "readable",
+        "sha256",
+        "image-signature"
+      ]
+    },
+    {
+      "path": "docs/screenshots/signup.jpg",
+      "bytes": 46933,
+      "sha256": "b30ba6fb11441f8a8f788bcb7627fe12bda0473943531b337d427f49a789ea86",
+      "checks": [
+        "readable",
+        "sha256",
+        "image-signature"
+      ]
+    },
+    {
+      "path": "docs/screenshots/sre-classic-cloud.jpg",
+      "bytes": 39021,
+      "sha256": "7136bf9763a4410c3caa54b2074beeb3a63cf6bd3e1ca8fb2d780ce3411c1edd",
+      "checks": [
+        "readable",
+        "sha256",
+        "image-signature"
+      ]
+    },
+    {
+      "path": "docs/verification.md",
+      "bytes": 12569,
+      "sha256": "9bc6ef258ecb3d282a82b9adcd5699a0f988cdd68e05d9d0fc3139ddbbc17a1c",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "local-links"
+      ]
+    },
+    {
+      "path": "frontend/reliability-dashboard/.dockerignore",
+      "bytes": 40,
+      "sha256": "b576b977c6a95fcbfbd77a67f31bd99d44a0df9ff9205b0ea9dd0037ab20df91",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "frontend/reliability-dashboard/Dockerfile",
+      "bytes": 260,
+      "sha256": "d6dbdfa31e0c3af83985f59d08f4342c7fccecdce333e6ee79741c52aa99d1d8",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "frontend/reliability-dashboard/index.html",
+      "bytes": 319,
+      "sha256": "abd7c34ea404b54fbe7f6828c7456f1aea07aad13f6796c10677266c167cf912",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "frontend/reliability-dashboard/nginx.conf",
+      "bytes": 361,
+      "sha256": "c71efcdca1a4aae9d7799a3a2e6897589fba8604c48cc1039cddc7f60f858b5c",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "frontend/reliability-dashboard/package-lock.json",
+      "bytes": 77054,
+      "sha256": "35394466827006b93573f8f6922190e224ddc6a3f2452dc3a147d9a0cedb2690",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "json-parse"
+      ]
+    },
+    {
+      "path": "frontend/reliability-dashboard/package.json",
+      "bytes": 677,
+      "sha256": "4740bf893415d7542ba75772cafd8187b6cdc7cfc1c0e4bf64a09f92cebd356d",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "json-parse"
+      ]
+    },
+    {
+      "path": "frontend/reliability-dashboard/src/AuthPages.jsx",
+      "bytes": 12178,
+      "sha256": "7ae527539ba5a85b7077a6cf39fe2dfe6043645596b505812863abed0f85fd8c",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "frontend/reliability-dashboard/src/authRoutes.js",
+      "bytes": 927,
+      "sha256": "cf5a3bd729d29d5288190ff50e83965ae85cb1d05256d6133cf15d6903e24ef9",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "javascript-syntax"
+      ]
+    },
+    {
+      "path": "frontend/reliability-dashboard/src/authRoutes.test.js",
+      "bytes": 763,
+      "sha256": "51a1b55286fca7aefb14a66f26d5035dfc5ad6d533c49a699185e934e82dcefc",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "javascript-syntax"
+      ]
+    },
+    {
+      "path": "frontend/reliability-dashboard/src/components/ExportButton.jsx",
+      "bytes": 2325,
+      "sha256": "f2f04164d3b216a6dfe9c10b6bbe6ca555134e6e0b60bc6324f9e3a6a74cfc9f",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "frontend/reliability-dashboard/src/components/ReliabilityMark.jsx",
+      "bytes": 2456,
+      "sha256": "1b600f33a1f5ea59ed2030b8b2e07a460ee1bdbb2c92fbdd5cc6b8bb05185596",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "frontend/reliability-dashboard/src/components/WorkspaceTools.jsx",
+      "bytes": 26284,
+      "sha256": "32867e95e21125e7a5dafcc9bdd58bb7a49d31e99709513e2831aef73727c0bb",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "frontend/reliability-dashboard/src/main.jsx",
+      "bytes": 42366,
+      "sha256": "acb25e71543a4e6d1066fbf9d3fd3dff9c062becdcd143f9fb9782405bfbbaad",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "frontend/reliability-dashboard/src/style.css",
+      "bytes": 30946,
+      "sha256": "552f0e784a3c3788938b0cf6c5e200bf9590fd0a460be65623d1cb4232d46225",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "frontend/reliability-dashboard/src/workflows.js",
+      "bytes": 2219,
+      "sha256": "2f23c9d3c262a15cacc923924b52e588c4ed01503a66bed0fdb7bc3b232c2508",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "javascript-syntax"
+      ]
+    },
+    {
+      "path": "frontend/reliability-dashboard/src/workflows.test.js",
+      "bytes": 2312,
+      "sha256": "219690eac81e500d7ee122b0005507af12bc328416f4527313928684ad872bba",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "javascript-syntax"
+      ]
+    },
+    {
+      "path": "frontend/reliability-dashboard/vite.config.js",
+      "bytes": 314,
+      "sha256": "80adf7ee0061fed6e71189dbfcebc22f40048d1233b833062c7d914424449fad",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "javascript-syntax"
+      ]
+    },
+    {
+      "path": "kubernetes/demo-services.yaml",
+      "bytes": 4677,
+      "sha256": "39d0d981469d6fb14a1b8c9aa7805bd1eabb8bb9f98717ce88d100c361f8b757",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "kubernetes/grafana.yaml",
+      "bytes": 1439,
+      "sha256": "45a9d44b1634e9d87c3197b9be7c187b4ac2c1d362a8fe28ee09ea676a1f7c15",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "kubernetes/load-generator.yaml",
+      "bytes": 653,
+      "sha256": "d9835842f09c17453feecbab5d443104a4721e0dcdefd69cd8758915d4c29803",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "kubernetes/monitoring.yaml",
+      "bytes": 2005,
+      "sha256": "3ad4acf7680adf4752bb85d461b9ba31e845c2f0bbd45ec0b6fd4a62195fb6fb",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "kubernetes/platform.yaml",
+      "bytes": 4251,
+      "sha256": "f9fe79a13d622119a4ed622f1e2bf3e9f869e91203f7c16fe07640dfbda43803",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "kubernetes/rbac.yaml",
+      "bytes": 564,
+      "sha256": "2da6b485f7a92812af1dcf7fa73c2658239ba582b49d9562b0af2c5d9a91ab78",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "monitoring/grafana/dashboards/services.json",
+      "bytes": 2789,
+      "sha256": "05b9e426d0d65ac33faed15fe2c33f32b2eea613eec9731ea3385e98577a4d3b",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "json-parse"
+      ]
+    },
+    {
+      "path": "monitoring/grafana/provisioning/dashboards/default.yml",
+      "bytes": 115,
+      "sha256": "d5c5f8f873c8b9e63445d482086bf373881bc15042c968db23ea8373d3cf93e8",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "monitoring/grafana/provisioning/datasources/prometheus.yml",
+      "bytes": 159,
+      "sha256": "8b88aac68fc9a1c3a8ba959083517e281603b29c7c7b1de075b2526bfdff471d",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "monitoring/opentelemetry/collector.yml",
+      "bytes": 338,
+      "sha256": "421a2dcdcea9d93e6eef135dca12e43dff1de24359744ca1e6ee5dfad9893a66",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "monitoring/prometheus/prometheus.yml",
+      "bytes": 240,
+      "sha256": "1b5f9f126125027aafda877e6fd9dc2743da1aacdcc9b99ac364c379526e592f",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "scripts/audit-api.mjs",
+      "bytes": 6508,
+      "sha256": "e8221a4595ad76ef11a64cfcabd0041d66de2bf908e30c7f65085c324623a199",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "javascript-syntax"
+      ]
+    },
+    {
+      "path": "scripts/check_source.py",
+      "bytes": 2863,
+      "sha256": "5ad71a9287af7967e24b93413f204db81e7a8f43fb969e911e9fa229f04104e1",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "python-syntax"
+      ]
+    },
+    {
+      "path": "scripts/deploy-local-k8s.sh",
+      "bytes": 2100,
+      "sha256": "77d4df3440e5498e1f4b25b84876269f36b2e7bbe2dbedb2b1c9bc3f77b62575",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "shell-syntax"
+      ]
+    },
+    {
+      "path": "scripts/init-local.mjs",
+      "bytes": 1988,
+      "sha256": "a3403be9a68c6aa502ab8a122b01e7a130b3a9e45459403f7b57d24324d52adc",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "javascript-syntax"
+      ]
+    },
+    {
+      "path": "scripts/init-local.test.mjs",
+      "bytes": 1583,
+      "sha256": "81aafa9736c166fb57c21fc2e6975aa469d202330240ca31647ec2419c6967be",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "javascript-syntax"
+      ]
+    },
+    {
+      "path": "scripts/measure-detection.mjs",
+      "bytes": 3966,
+      "sha256": "0e27a0d0c3e6b68b7d22e8ea7434f2f428d78bda1b26e0845b73b1501078ce4c",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "javascript-syntax"
+      ]
+    },
+    {
+      "path": "scripts/project_tools.py",
+      "bytes": 5461,
+      "sha256": "4783f2da8249f9a8c848bf7e158bae1281b91a94c73c01ccf7f637987a3c8ecf",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "python-syntax"
+      ]
+    },
+    {
+      "path": "scripts/smoke-test.mjs",
+      "bytes": 3866,
+      "sha256": "301eb55b36458c89b7f347a7c1b9b0e93133b13dbcf37c54753a13852e2c67ec",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "javascript-syntax"
+      ]
+    },
+    {
+      "path": "scripts/start-local.sh",
+      "bytes": 336,
+      "sha256": "ad5698e6b84e3a539926f4ddf15c04dd6c6e643f312882bbcbc1a483526fb399",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "shell-syntax"
+      ]
+    },
+    {
+      "path": "scripts/test_project_tools.py",
+      "bytes": 3229,
+      "sha256": "c401a21fcd99db9d37b3d95d33710b9112c96fc275097234e38a7e3ef2759394",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "python-syntax"
+      ]
+    },
+    {
+      "path": "services/.dockerignore",
+      "bytes": 40,
+      "sha256": "b576b977c6a95fcbfbd77a67f31bd99d44a0df9ff9205b0ea9dd0037ab20df91",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "services/Dockerfile",
+      "bytes": 564,
+      "sha256": "ecf92ffe6d2f5bc9f58b647d96d4681dc5e71d73950e30d3e02d0569e9361f9e",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "services/common/src/main/java/com/cloudreliability/demo/DemoApplication.java",
+      "bytes": 280,
+      "sha256": "01f8f635a19372085fe53a30a264fbec528af03dda5aa5f4325025bb8745716e",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "services/common/src/main/java/com/cloudreliability/demo/DemoController.java",
+      "bytes": 2627,
+      "sha256": "930c6003d7d44f2c9acfae4229e9a6271b88c2d938ecba29c638e7252cadc72b",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "services/common/src/main/java/com/cloudreliability/demo/FaultService.java",
+      "bytes": 1319,
+      "sha256": "771d5c1fb00841902b49481c96240dd84df93413ef784459c5de2b3eeda42a92",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "services/common/src/main/java/com/cloudreliability/demo/RequestMetricsFilter.java",
+      "bytes": 1971,
+      "sha256": "aecd4e0d04e37c6f1a07d470b50770ca53549795fa2b3413db49b98b350cfc82",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "services/common/src/main/java/com/cloudreliability/demo/TelemetryConfiguration.java",
+      "bytes": 3309,
+      "sha256": "f266987460bbcfe3a9bd524f434fd4dcc20fe15a80bad0d13e1a24b37866cbe4",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "services/common/src/main/resources/application.yml",
+      "bytes": 217,
+      "sha256": "7704dae42ec3ecb324f2fd4ce00df224dc44b6ae22c1e456be73be00d624eb4a",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "services/common/src/test/java/com/cloudreliability/demo/DemoApplicationTest.java",
+      "bytes": 416,
+      "sha256": "8a6a3b289c9fdd59ff8424563807969b29a3d235c401e7d4bc072d9755af883a",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "services/load-generator/LoadGenerator.java",
+      "bytes": 1477,
+      "sha256": "187cdc491f98bedf6956977b9e3acbdb6f9ed77ad864bac8eeec7af828450ba6",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "services/order-service/pom.xml",
+      "bytes": 713,
+      "sha256": "5bfa201203c5d68015b056a918c43a3ecfd6695b7619ef88161c72984506acef",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "xml-parse"
+      ]
+    },
+    {
+      "path": "services/payment-service/pom.xml",
+      "bytes": 715,
+      "sha256": "17162add6e7d820870d046b8ba0c053517ded1ef19b93c79cee4a0a03be03638",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "xml-parse"
+      ]
+    },
+    {
+      "path": "services/pom.xml",
+      "bytes": 1511,
+      "sha256": "137b27e2865d554f05796c74282881f9c01ca43399d809bbf3ab1fdb4c0c8ffa",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "xml-parse"
+      ]
+    },
+    {
+      "path": "services/user-service/pom.xml",
+      "bytes": 712,
+      "sha256": "d8a2dde9840ceb050edb0ed16833b6f31008cc06498591dfc3e6866dd861d036",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8",
+        "xml-parse"
+      ]
+    },
+    {
+      "path": "terraform/.terraform.lock.hcl",
+      "bytes": 1407,
+      "sha256": "5f753c99e33ab4c4a9de6b2096b69c61561dbe80945c43b1c5c6f2f039ffbdf1",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    },
+    {
+      "path": "terraform/main.tf",
+      "bytes": 3865,
+      "sha256": "a38cfb8c6b88444c57e048b6b5c3ab2e85071914a9ec48d007bc8939c55c0c65",
+      "checks": [
+        "readable",
+        "sha256",
+        "utf8"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+ALTER TABLE users ALTER COLUMN email SET NOT NULL;
+ALTER TABLE users ALTER COLUMN password_hash SET NOT NULL;
+ALTER TABLE users ALTER COLUMN role SET NOT NULL;
+ALTER TABLE cloud_services ALTER COLUMN name SET NOT NULL;
+ALTER TABLE cloud_services ALTER COLUMN metric_name SET NOT NULL;
+ALTER TABLE telemetry_metrics ALTER COLUMN service_id SET NOT NULL;
+ALTER TABLE telemetry_metrics ALTER COLUMN window_start SET NOT NULL;
+ALTER TABLE telemetry_metrics ALTER COLUMN window_end SET NOT NULL;
+ALTER TABLE telemetry_metrics ADD CONSTRAINT coverage_range CHECK(coverage BETWEEN 0 AND 100);
+ALTER TABLE slos ADD CONSTRAINT slo_kind CHECK(kind IN ('AVAILABILITY','LATENCY'));
+ALTER TABLE slos ADD CONSTRAINT slo_status CHECK(status IN ('PROPOSED','ACTIVE','RETIRED','REJECTED'));
+ALTER TABLE slos ADD CONSTRAINT latency_threshold_required CHECK(kind <> 'LATENCY' OR latency_threshold > 0);
+ALTER TABLE alerts ADD CONSTRAINT alert_status CHECK(status IN ('OPEN','ACKNOWLEDGED','RESOLVED'));
+ALTER TABLE slo_policies ADD CONSTRAINT burn_order CHECK(critical_burn > warning_burn AND warning_burn > 0);

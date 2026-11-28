@@ -1,0 +1,24 @@
+{
+  "measuredAt": "2026-09-26T04:33:33.304Z",
+  "scenario": "Local simulated database delay",
+  "service": "user-service",
+  "samples": 1,
+  "pollIntervalSeconds": 5,
+  "faultStartedAt": "2026-09-26T04:31:47.353Z",
+  "alertCreatedAt": "2026-09-26T04:33:28.814095Z",
+  "alertCreationDelaySeconds": 101.461,
+  "clientObservationDelaySeconds": 105.953,
+  "baseline": {
+    "p95": 72.14285714285714,
+    "requests": 207.99075596640148
+  },
+  "detected": {
+    "p95": 975,
+    "databaseLatency": 640,
+    "availability": 96.28271215344854,
+    "burnRate": null,
+    "quality": "VALID"
+  },
+  "recommendationVerified": true,
+  "limitations": "Single local functional measurement, not a benchmark. Database delay is simulated. This measures latency anomaly detection independently of SLO target calibration. No isolated processing latency or instrumentation overhead measurement."
+}

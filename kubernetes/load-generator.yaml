@@ -1,0 +1,22 @@
+apiVersion: batch/v1
+kind: Job
+metadata: {name: demo-load, namespace: reliability}
+spec:
+  activeDeadlineSeconds: 3700
+  ttlSecondsAfterFinished: 3600
+  backoffLimit: 1
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: load
+          image: eclipse-temurin:21-jdk-alpine
+          workingDir: /work
+          command: [java, LoadGenerator.java, '3600', '2']
+          resources:
+            requests: {cpu: 100m, memory: 128Mi}
+            limits: {cpu: '1', memory: 384Mi}
+          volumeMounts: [{name: source, mountPath: /work}]
+      volumes:
+        - name: source
+          configMap: {name: load-generator-code}

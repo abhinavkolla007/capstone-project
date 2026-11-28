@@ -1,0 +1,101 @@
+name: cloud-reliability
+x-demo: &demo
+  image: cloud-reliability-demo:local
+  build: ./services
+  restart: unless-stopped
+  depends_on:
+    - otel-collector
+  environment: &demo-env
+    OTEL_SERVICE_NAME: demo
+    OTEL_EXPORTER_OTLP_ENDPOINT: http://otel-collector:4318
+    OTEL_EXPORTER_OTLP_PROTOCOL: http/protobuf
+    OTEL_METRICS_EXPORTER: otlp
+    OTEL_TRACES_EXPORTER: none
+    OTEL_LOGS_EXPORTER: none
+    OTEL_METRIC_EXPORT_INTERVAL: 10000
+    DEMO_ENABLED: 'true'
+    DEMO_TOKEN: ${DEMO_TOKEN:?Run node scripts/init-local.mjs}
+  mem_limit: 256m
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: reliability
+      POSTGRES_USER: reliability
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Run node scripts/init-local.mjs}
+    ports: ['127.0.0.1:5433:5432']
+    volumes: [pg-data:/var/lib/postgresql/data]
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U reliability -d reliability']
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  backend:
+    build: ./backend/reliability-platform
+    image: cloud-reliability-backend:local
+    ports: ['127.0.0.1:8081:8080']
+    environment:
+      SERVER_ADDRESS: 0.0.0.0
+      DB_URL: jdbc:postgresql://postgres:5432/reliability
+      DB_USERNAME: reliability
+      DB_PASSWORD: ${DB_PASSWORD}
+      JWT_SECRET: ${JWT_SECRET:?Run node scripts/init-local.mjs}
+      BOOTSTRAP_EMAIL: ${BOOTSTRAP_EMAIL}
+      BOOTSTRAP_PASSWORD: ${BOOTSTRAP_PASSWORD}
+      DEMO_ENABLED: 'true'
+      DEMO_TOKEN: ${DEMO_TOKEN}
+      PROMETHEUS_URL: http://prometheus:9090
+    depends_on:
+      postgres:
+        condition: service_healthy
+    mem_limit: 768m
+  frontend:
+    build: ./frontend/reliability-dashboard
+    image: cloud-reliability-frontend:local
+    ports: ['127.0.0.1:5173:8080']
+    depends_on: [backend]
+  otel-collector:
+    image: otel/opentelemetry-collector-contrib:0.132.0
+    command: ['--config=/etc/otel.yml']
+    volumes: ['./monitoring/opentelemetry/collector.yml:/etc/otel.yml:ro']
+  prometheus:
+    image: prom/prometheus:v3.5.0
+    command: ['--config.file=/etc/prometheus/prometheus.yml','--storage.tsdb.retention.time=35d']
+    volumes: ['./monitoring/prometheus/prometheus.yml:/etc/prometheus/prometheus.yml:ro',prom-data:/prometheus]
+    ports: ['127.0.0.1:9090:9090']
+  grafana:
+    image: grafana/grafana:12.1.1
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_PASSWORD:?Run node scripts/init-local.mjs}
+      GF_USERS_ALLOW_SIGN_UP: 'false'
+    volumes: ['./monitoring/grafana/provisioning:/etc/grafana/provisioning:ro','./monitoring/grafana/dashboards:/var/lib/grafana/dashboards:ro',grafana-data:/var/lib/grafana]
+    ports: ['127.0.0.1:3001:3000']
+  user-service:
+    <<: *demo
+    environment:
+      <<: *demo-env
+      SERVICE_NAME: user-service
+      OTEL_SERVICE_NAME: user-service
+  order-service:
+    <<: *demo
+    environment:
+      <<: *demo-env
+      SERVICE_NAME: order-service
+      OTEL_SERVICE_NAME: order-service
+  payment-service:
+    <<: *demo
+    environment:
+      <<: *demo-env
+      SERVICE_NAME: payment-service
+      OTEL_SERVICE_NAME: payment-service
+  load-generator:
+    image: eclipse-temurin:21-jdk-alpine
+    profiles: [load]
+    volumes: ['./services/load-generator:/work:ro']
+    working_dir: /work
+    command: ['java','LoadGenerator.java','3600','4']
+    depends_on: [user-service,order-service,payment-service]
+volumes:
+  pg-data:
+  prom-data:
+  grafana-data:

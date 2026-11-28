@@ -1,0 +1,35 @@
+name: Deploy reviewed images
+on:
+  workflow_dispatch:
+    inputs:
+      image_tag:
+        description: Previously tested Git commit SHA image tag
+        required: true
+permissions:
+  contents: read
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: staging
+    steps:
+      - uses: azure/setup-kubectl@v4
+      - name: Deploy to pre-provisioned namespace
+        env:
+          KUBE_CONFIG: ${{ secrets.KUBE_CONFIG }}
+          IMAGE_TAG: ${{ inputs.image_tag }}
+        run: |
+          [[ "$IMAGE_TAG" =~ ^[a-f0-9]{40}$ ]] || exit 1
+          umask 077
+          mkdir -p "$HOME/.kube"
+          printf '%s' "$KUBE_CONFIG" > "$HOME/.kube/config"
+          repo="${GITHUB_REPOSITORY,,}"
+          kubectl -n reliability set image deployment/backend backend="ghcr.io/$repo/backend:$IMAGE_TAG"
+          kubectl -n reliability set image deployment/frontend frontend="ghcr.io/$repo/frontend:$IMAGE_TAG"
+          for service in user order payment; do
+            kubectl -n reliability set image "deployment/$service-service" app="ghcr.io/$repo/demo:$IMAGE_TAG"
+          done
+          kubectl -n reliability rollout status deployment/backend --timeout=300s
+          kubectl -n reliability rollout status deployment/frontend --timeout=180s
+          for service in user order payment; do
+            kubectl -n reliability rollout status "deployment/$service-service" --timeout=180s
+          done
